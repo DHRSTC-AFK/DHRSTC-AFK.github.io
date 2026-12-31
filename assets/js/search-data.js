@@ -1,0 +1,1 @@
+window.DHR_SEARCH = [];
